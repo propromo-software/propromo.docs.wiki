@@ -2,7 +2,8 @@
  
 ## Propromo
 
-[registering](https://scribehow.com/shared/Registering_on_propromo_account__G8Bf7Al2Rh26ni4ztoTWCw)
+[registering](https://scribehow.com/shared/Registering_on_propromo_account__G8Bf7Al2Rh26ni4ztoTWCw)  
+[creating a monitor](https://scribehow.com/shared/Create_a_Monitor_on_propromoduckdnsorg__EP6939LTR7miYav_Epk2Wg)  
 
 ## Github
 
