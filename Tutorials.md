@@ -1,5 +1,5 @@
-# Scribehow
-
+# [Scribehow](https://scribehow.com/page/Propromo__MU4jHKxgQGaFxrY-THBpsg)
+ 
 ## Propromo
 
 [registering](https://scribehow.com/shared/Registering_on_propromo_account__G8Bf7Al2Rh26ni4ztoTWCw)
